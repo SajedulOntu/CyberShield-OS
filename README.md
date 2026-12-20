@@ -1,8 +1,8 @@
-# CyberShield OS — v0.5.2
+# CyberShield OS 
 System call–driven process monitoring and resource optimization platform. An Operating Systems course project, not an operating system kernel or antivirus.
 
 
-## v0.5.2 — UI edition
+## UI edition
 
 A visual upgrade of v0.5.1, not the separate v0.6 governor branch. It retains the same native C experiments, benchmark methodology, security policies, local SQLite database and authenticated Supabase integration.
 
