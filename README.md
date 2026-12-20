@@ -121,3 +121,18 @@ Built from verified v0.5, independently of the optional v0.6 adaptive governor. 
 - I/O research lab evaluates six buffer sizes, two modes, three payload sizes and five or nine rotated trials; chart includes median and IQR, kernel profiling, raw measurements, separate full trace comparison and JSON/CSV/Markdown report export. Results are stored locally.
 - Original optimization lab adds descriptive trial statistics; memory page replacement adds a reference stepper.
 - Optional cloud migration: run supabase/migrate_v051.sql only to upload new I/O research records. It preserves existing rows and RLS and allows the planned governor record kind as well. No need to recreate your project.
+
+
+
+## 🎬 Project Demonstration
+
+[![Watch Demo](https://img.shields.io/badge/Watch-Project_Demonstration-E53935?style=for-the-badge&logo=youtube&logoColor=white)](https://drive.google.com/file/d/1zuu6lnZjY8Lu5f8xEk1ug6k6-pBbtzry/view?usp=sharing)
+
+Demonstration Highlights
+
+- Real-time Windows resource monitoring
+- Native Linux system call analysis using C and strace
+- System call and performance optimization
+- Process management and inter-process communication
+- CPU scheduling, memory management and deadlock avoidance
+- SQLite and Supabase cloud synchronization
